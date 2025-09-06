@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AppPedidos</string>
+    <string name="title">Menú del Restaurante</string>
+    <string name="opc1">Hamburguesa</string>
+    <string name="opc2">Hot Dog</string>
+    <string name="opc3">Pizza</string>
+    <string name="subTitle">Escoge acompañamientos extras</string>
+    <string name="note">(Opcional)</string>
+    <string name="lblExtra1">Papas Fritas</string>
+    <string name="lblExtra2">Helado</string>
+    <string name="lblExtra3">Bebida</string>
+    <string name="btnSend">Calcular total</string>
+    <string name="titleReviewOrder">Resumen de tu pedido</string>
+</resources>

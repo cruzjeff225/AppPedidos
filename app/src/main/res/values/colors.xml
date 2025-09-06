@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#D32F2F</color> <!-- Rojo fuerte -->
+    <color name="colorPrimaryDark">#B71C1C</color> <!-- Rojo más oscuro -->
+    <color name="colorAccent">#FFC107</color> <!-- Amarillo mostaza -->
+    <color name="colorBackground">#FFFFFF</color> <!-- Blanco -->
+    <color name="colorSurface">#F5F5F5</color> <!-- Gris claro -->
+    <color name="colorTextPrimary">#212121</color> <!-- Gris oscuro (casi negro) -->
+    <color name="colorTextSecondary">#757575</color> <!-- Gris medio -->
+    <color name="colorButton">#FF5722</color> <!-- Naranja fuerte -->
+    <color name="colorButtonText">#FFFFFF</color> <!-- Blanco para texto de botón -->
+    <color name="colorSuccess">#4CAF50</color> <!-- Verde -->
+    <color name="colorWarning">#FF9800</color> <!-- Naranja -->
+    <color name="colorError">#F44336</color> <!-- Rojo claro -->
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+</resources>
